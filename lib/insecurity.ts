@@ -52,7 +52,7 @@ export const cutOffPoisonNullByte = (str: string) => {
 }
 
 //export const isAuthorized = () => expressJwt(({ secret: publicKey }) as any)
-// Updated isAuthorized implementation
+// Updated isAuthorized implementation.
 export const isAuthorized = () => {
   return (req: Request, res: Response, next: NextFunction) => {
     const token = req.headers.authorization ? req.headers.authorization.split(' ')[1] : req.cookies.token
